@@ -1,0 +1,22 @@
+name: Tarea
+description: Una tarea para una o varias personas del equipo
+labels: []
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué hay que hacer
+      description: Pasos concretos o checklist.
+    validations:
+      required: true
+  - type: textarea
+    id: entregable
+    attributes:
+      label: Entregable
+      description: Qué cuenta como terminado (PR, comentario, paper en Zotero, post en Discussions...).
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Fecha límite

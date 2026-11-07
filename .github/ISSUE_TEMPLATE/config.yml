@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Foro del equipo (Discussions)
+    url: https://github.com/Mmateo101/PM10-PM25-Prediction/discussions
+    about: Ideas, dudas y retrospectivas van en Discussions.

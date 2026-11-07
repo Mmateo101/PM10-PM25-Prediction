@@ -1,0 +1,30 @@
+% =====================================================================
+% main.tex — entry point of the manuscript.
+% Build: `make pdf` from the repo root (output in docs/manuscript/build/main.pdf).
+% Write content in sections/, not here.
+% =====================================================================
+\documentclass[10pt, twocolumn]{article}
+
+\input{preamble}
+
+% TODO: define title, authorship and affiliations with the team.
+\title{Forecasting PM\textsubscript{10} and PM\textsubscript{2.5} in the Mexico City Metropolitan Area}
+\author{Authors to be defined}
+\date{\today}
+
+\begin{document}
+
+\makefrontmatter{sections/abstract}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/data}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\balance
+\printbibliography
+
+\end{document}

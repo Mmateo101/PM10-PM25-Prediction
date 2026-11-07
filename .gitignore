@@ -1,0 +1,55 @@
+__pycache__/
+*.pyc
+
+# uv / venv
+venv/
+.venv/
+
+# data (never commit data; see data/README.md)
+data/*
+!data/README.md
+Datos/
+
+# Local sketches kept outside the repo (copies live in docs/propuesta/)
+/Documento_PM10_PM25.docx
+/Presentacion_PM10_PM25.html
+/Hoja de Team Management - Planning.xlsx
+~$*
+
+# Secrets / local MCP config
+.mcp.json
+.env
+
+# exploration
+notebooks/exploration/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Logs / notebooks / outputs
+*.log
+.ipynb_checkpoints/
+output/
+
+# LaTeX
+/docs/manuscript/*.pdf
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

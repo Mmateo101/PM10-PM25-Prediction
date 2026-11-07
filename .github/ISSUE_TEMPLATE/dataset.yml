@@ -1,0 +1,21 @@
+name: Base de datos
+description: Proponer o documentar una fuente de datos
+labels: ["Datasets/Databases"]
+body:
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente y URL
+    validations:
+      required: true
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Detalle
+      value: |
+        - **Variables:**
+        - **Cobertura temporal:**
+        - **Resolución (horaria, diaria...):**
+        - **Cobertura espacial / estaciones:**
+        - **Formato y cómo se descarga:**
+        - **Cómo se une con RAMA (llave estación/hora):**

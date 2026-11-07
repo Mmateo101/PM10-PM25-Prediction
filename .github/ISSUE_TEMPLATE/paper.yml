@@ -1,0 +1,21 @@
+name: Paper
+description: Resumen de un paper leído (estado del arte)
+labels: ["Leer Papers"]
+body:
+  - type: input
+    id: cita
+    attributes:
+      label: Paper (DOI o link) y llave de Zotero
+    validations:
+      required: true
+  - type: textarea
+    id: resumen
+    attributes:
+      label: Resumen
+      value: |
+        - **Datos / región:**
+        - **Variables explicativas:**
+        - **Modelo(s):**
+        - **Horizonte de predicción:**
+        - **Métrica y resultado:**
+        - **Qué podemos reutilizar:**
