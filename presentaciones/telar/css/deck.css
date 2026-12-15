@@ -1,0 +1,195 @@
+@font-face{font-family:'Space Grotesk';font-weight:500;src:url(../fonts/space-grotesk-500.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:700;src:url(../fonts/space-grotesk-700.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url(../fonts/inter-500.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(../fonts/inter-700.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;src:url(../fonts/bricolage-800.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:600;src:url(../fonts/bricolage-600.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:700;src:url(../fonts/caveat-700.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;src:url(../fonts/instrument-serif-italic.woff2) format('woff2')}
+
+/* Paleta de tintes: añil #2B4C7E · grana #A8323E · cempasúchil #E0861A · musgo #5E6E2F · Campeche #553257 · crudo #F3EBDD · tinta #2A2320 · madera #A06B3F */
+:root{--head:'Space Grotesk','Segoe UI',sans-serif;--body:'Inter','Segoe UI',sans-serif;--serif:'Instrument Serif',Georgia,serif;--disp:'Bricolage Grotesque','Segoe UI',sans-serif;
+  --tinta:#2A2320;--crudo:#F3EBDD;--crudo2:#E6D9C2;--grana:#A8323E;--anil:#2B4C7E;--cempa:#E0861A;--musgo:#5E6E2F;--campeche:#553257;--madera:#A06B3F}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#000}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;overflow:hidden;background:#141B30;font-family:var(--body);color:var(--tinta);transform-origin:50% 50%}
+.scene{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.abs{position:absolute;left:0;top:0}
+a{color:inherit}
+
+/* ---------- telas de fondo (CSS, planas) ---------- */
+.manta{background-color:#F3EBDD;background-image:repeating-linear-gradient(90deg,rgba(160,107,63,.08) 0 2px,transparent 2px 14px),repeating-linear-gradient(0deg,rgba(160,107,63,.08) 0 2px,transparent 2px 14px)}
+.anil{background-color:#1E3354;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 3px,transparent 3px 16px),repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 3px,transparent 3px 16px)}
+.madera{background-color:#A06B3F;background-image:repeating-linear-gradient(0deg,rgba(112,70,38,.35) 0 3px,transparent 3px 58px)}
+
+/* ---------- transiciones ---------- */
+#wipe{position:absolute;inset:0;z-index:80;pointer-events:none;clip-path:inset(0 100% 0 0)}
+#bar{position:absolute;left:0;bottom:0;height:6px;width:100%;z-index:90;background:repeating-linear-gradient(90deg,#E0861A 0 40px,#A8323E 40px 80px,#2B4C7E 80px 120px,#5E6E2F 120px 160px,#553257 160px 200px);transform-origin:0 0;transform:scaleX(0);transition:transform .6s}
+#hint{position:absolute;right:26px;bottom:16px;z-index:91;font:500 15px var(--body);color:rgba(243,235,221,.5);transition:opacity .6s}
+#grain{position:absolute;inset:0;z-index:70;pointer-events:none;opacity:.06;mix-blend-mode:overlay}
+
+/* ---------- portada ---------- */
+#cover canvas{position:absolute;inset:0}
+.cv-eb{font:700 22px var(--head);letter-spacing:.34em;text-transform:uppercase;color:#F2B54A}
+.cv-t{font:800 104px/1 var(--disp);letter-spacing:-.025em;color:#F3EBDD}
+.cv-t em{font:400 118px/1 var(--serif);letter-spacing:-.01em;color:#F2B54A}
+.cv-s{font:500 32px/1.4 var(--body);color:rgba(243,235,221,.8)}
+.cv-chip{display:inline-flex;align-items:center;gap:12px;padding:11px 24px 11px 14px;border:2px dashed rgba(243,235,221,.38);border-radius:999px;font:700 24px var(--body);color:#F3EBDD;background:rgba(11,14,25,.45)}
+.cv-chip i{width:24px;height:24px;border-radius:50%;display:inline-block}
+.cv-ase{margin-top:22px;font:500 27px var(--body);color:rgba(243,235,221,.75)}
+.cv-ase b{color:#F8D99A;font-weight:700}
+
+/* ---------- el taller (equipo) ---------- */
+.ab-item{position:absolute;left:0;top:0;width:820px;height:460px;border-radius:22px;padding:46px 50px;background:#FFFDF8;color:var(--tinta);box-shadow:0 14px 0 rgba(42,35,32,.18);transform-origin:0 0;overflow:hidden}
+.ab-item::before{content:"";position:absolute;inset:14px;border:3px dashed rgba(168,50,62,.45);border-radius:14px;pointer-events:none}
+.ab-k{font:700 20px var(--head);letter-spacing:.28em;text-transform:uppercase;color:#A8323E}
+.ab-sub{font:500 27px/1.4 var(--body);color:#6B5E55;margin-top:14px}
+.av{display:flex;flex-direction:column;align-items:center;gap:14px;width:140px}
+.av i{width:108px;height:108px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 46px var(--disp);font-style:normal;color:#FFFDF8;box-shadow:inset 0 0 0 6px rgba(255,255,255,.25)}
+.av b{font:700 25px/1.2 var(--body);text-align:center}
+.ase{flex:1;display:flex;align-items:center;gap:20px;padding:30px 24px;border-radius:18px;background:#F3EBDD}
+.ase i{width:22px;height:92px;border-radius:11px;display:block}
+.ase b{font:800 46px/1 var(--disp);letter-spacing:-.01em;white-space:nowrap}
+.ab-flow{display:flex;align-items:center;gap:14px;margin-top:44px;flex-wrap:wrap}
+.ab-flow span{padding:14px 22px;border-radius:14px;background:#F3EBDD;font:800 34px var(--disp)}
+.ab-flow em{font:700 34px var(--body);font-style:normal;color:#A8323E}
+
+/* ---------- índice ---------- */
+.ix-row{position:absolute;left:0;top:0;display:flex;align-items:center;gap:30px;height:96px}
+.ix-n{font:800 40px var(--disp);width:76px;text-align:right;opacity:.8}
+.ix-bar{width:16px;height:64px;border-radius:8px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.18)}
+.ix-l{font:800 50px var(--disp);letter-spacing:-.01em;color:#F3EBDD;white-space:nowrap}
+
+/* ---------- el mundo (ilustración plana) ---------- */
+.wov{width:1920px;height:1080px;background-color:#EADFC8;background-image:repeating-linear-gradient(90deg,rgba(160,107,63,.10) 0 3px,transparent 3px 18px),repeating-linear-gradient(0deg,rgba(168,50,62,.07) 0 3px,transparent 3px 18px)}
+.wveil{width:1920px;height:1080px;background:rgba(42,35,32,.5);z-index:2}
+.wring{position:absolute;left:960px;top:540px;border-radius:50%;transform:translate(-50%,-50%);z-index:60;pointer-events:none}
+.wplace,.wtitle,.wcard,.wtile{position:absolute;left:0;top:0}
+.wplace{overflow:hidden;z-index:1}
+.wplace svg{width:100%;height:100%;display:block}
+.wplace.post{border:7px solid #FFFDF8;border-radius:14px;box-shadow:0 10px 0 rgba(42,35,32,.18)}
+.wtitle{z-index:8;background:#FFFDF8;border-radius:22px;box-shadow:0 12px 0 rgba(42,35,32,.22);color:var(--tinta);overflow:hidden}
+.wtitle.ovm{background:transparent;box-shadow:none;overflow:visible}
+.wtitle>*,.wcard>*,.wtile>*{position:absolute;left:0;top:0}
+.wtitle .badge{border-radius:50%;color:#FFFDF8;font:800 40px/1 var(--disp);display:flex;align-items:center;justify-content:center}
+.wtitle .nm,.wcard .nm,.wtile .nm{font-family:var(--disp);font-weight:800;line-height:1.08;white-space:nowrap;letter-spacing:-.01em}
+.wtitle .sb{font:700 40px/1.15 'Caveat';color:#7A6C63;white-space:normal}
+.wtitle .sb.q{font-family:var(--body);font-weight:500;line-height:1.38;color:var(--tinta)}
+.wtitle .sb.q b{font-weight:700}
+.wcard{z-index:4;background:#FFFDF8;border-radius:22px;box-shadow:0 12px 0 rgba(42,35,32,.24);color:var(--tinta);overflow:hidden}
+.wcard .bar{left:0;top:0;width:100%;height:10px;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 10px,transparent 10px 20px)!important}
+.wcard .kk{font:800 22px var(--disp);letter-spacing:.14em;white-space:nowrap}
+.wcard.ovm{border-radius:10px;box-shadow:0 6px 0 rgba(42,35,32,.14)}
+.wtile{z-index:6;background:#FFFFFF;border-radius:18px;box-shadow:0 8px 0 rgba(42,35,32,.16);color:var(--tinta);overflow:hidden}
+.wtile .art{overflow:hidden}
+.wtile .art svg{width:100%;height:100%;display:block}
+.wtile .tg{font:700 32px/1.06 'Caveat';white-space:normal}
+
+/* ---------- el tablero de pedidos ---------- */
+.tt-board{background:#F3EBDD;border-radius:18px;box-shadow:0 14px 0 rgba(42,35,32,.3);background-image:repeating-linear-gradient(90deg,rgba(160,107,63,.07) 0 2px,transparent 2px 14px),repeating-linear-gradient(0deg,rgba(160,107,63,.07) 0 2px,transparent 2px 14px)}
+.tt-board::before{content:"";position:absolute;inset:16px;border:3px dashed rgba(168,50,62,.4);border-radius:12px}
+.tt-h{font:800 60px var(--disp);letter-spacing:-.015em;color:var(--tinta)}
+.tt-due{padding:14px 28px;border-radius:999px;background:#A8323E;color:#FFFDF8;font:500 28px var(--body);white-space:nowrap}
+.tt-due b{font-weight:700}
+.tt-cinta{position:absolute}
+.tt-cinta svg{display:block;overflow:visible}
+.tt-wins{position:relative;height:90px}
+.tt-win{position:absolute;top:18px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.tt-win b{font:800 38px var(--disp)}
+.tt-win span{font:700 34px 'Caveat';color:#7A6C63}
+.tt-cat{position:absolute;left:0;top:0;display:flex;align-items:center;gap:14px;padding:0 18px;border-radius:14px;background:#FFFDF8;box-shadow:0 6px 0 rgba(42,35,32,.22)}
+.tt-cat i{width:40px;height:40px;flex:none}
+.tt-cat i svg{width:100%;height:100%;display:block}
+.tt-cat b{font:800 30px var(--disp);white-space:nowrap}
+.tt-cat span{margin-left:auto;font:700 28px 'Caveat';color:#7A6C63;white-space:nowrap}
+.tt-row{position:absolute;left:0;top:0;display:grid;grid-template-columns:240px repeat(4,1fr);gap:14px;font-size:18px;transition:background .4s}
+.tt-name{display:flex;align-items:center;gap:.7em;padding:0 10px;border-radius:14px;background:#FFFDF8;box-shadow:inset 8px 0 0 var(--pc)}
+.tt-name i{width:2.4em;height:2.4em;flex:none;border-radius:50%;background:var(--pc);color:#FFFDF8;display:flex;align-items:center;justify-content:center;font:800 1.2em var(--disp);font-style:normal;max-width:56px;max-height:56px}
+.tt-name b{font:800 1.45em var(--disp);letter-spacing:-.01em}
+.tt-cell{display:flex;align-items:center;padding:.5em .85em;border-radius:14px;background:#FFFDF8;font:500 1em/1.3 var(--body);color:var(--tinta);border:2px solid color-mix(in srgb,var(--cc) 40%,transparent);overflow:hidden}
+.tt-cell code{font:700 .95em var(--head);color:var(--campeche);background:rgba(85,50,87,.08);padding:0 .25em;border-radius:5px}
+.tt-cell.vacio{justify-content:center;color:#C2B29A;font-weight:700;background:rgba(255,253,248,.5)}
+.tt-row.foco .tt-cell{background:#FFFFFF;box-shadow:0 8px 0 rgba(42,35,32,.12)}
+.tt-row.foco .tt-name{background:var(--pc);color:#FFFDF8}
+.tt-row.foco .tt-name i{background:#FFFDF8;color:var(--pc)}
+
+/* ---------- la entrega ---------- */
+.en-win{text-align:center;display:flex;flex-direction:column;gap:2px;margin-top:-30px}
+.en-win b{font:800 34px var(--disp)}
+.en-win span{font:700 30px 'Caveat';color:#7A6C63;white-space:nowrap}
+.en-desc{text-align:center;font:700 40px 'Caveat';color:#A8323E}
+.en-lane{height:58px}
+.en-lane svg{display:block;border-radius:8px;box-shadow:0 6px 0 rgba(42,35,32,.14)}
+.en-l{position:absolute;top:2px;white-space:nowrap;display:flex;flex-direction:column}
+.en-l.r{left:calc(100% + 22px)}
+.en-l.l{right:calc(100% + 22px);text-align:right}
+.en-l b{font:800 30px/1.05 var(--disp);color:var(--tinta)}
+.en-l span{font:700 28px/1 'Caveat';color:#7A6C63}
+.en-stamp{width:800px;padding:36px 46px;border-radius:22px;background:#A8323E;color:#FFFDF8;box-shadow:0 14px 0 rgba(42,35,32,.25);transform-origin:50% 50%}
+.en-stamp::before{content:"";position:absolute;inset:14px;border:3px dashed rgba(255,253,248,.55);border-radius:14px}
+.en-stamp .k{font:700 24px var(--head);letter-spacing:.24em;text-transform:uppercase;color:#F8D99A}
+.en-stamp .v{font:800 54px/1.05 var(--disp);letter-spacing:-.015em;margin-top:16px}
+.en-stamp .v em{font:400 58px var(--serif);color:#F8D99A}
+
+/* ---------- utilidades SVG ---------- */
+.fb{transform-box:fill-box;transform-origin:50% 50%}
+
+/* ---------- animaciones: solo dentro de .live (el lugar actual y la viñeta en foco) ---------- */
+@keyframes rock{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes flow{to{stroke-dashoffset:-44}}
+@keyframes fadeo{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes breathe{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.25)}}
+@keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(var(--sx,48px))}}
+@keyframes cloud{0%,100%{transform:translateX(0)}50%{transform:translateX(60px)}}
+@keyframes puff{0%{transform:translateY(0) scale(.6);opacity:0}30%{opacity:.85}100%{transform:translateY(-40px) scale(1.25);opacity:0}}
+@keyframes float{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(16px,-22px) rotate(30deg)}}
+@keyframes heat{0%,100%{transform:scale(.85)}50%{transform:scale(1.12)}}
+@keyframes glide{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--gx),var(--gy))}}
+@keyframes vane{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(18deg)}}
+@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+@keyframes glowf{0%,100%{fill-opacity:.15}50%{fill-opacity:.9}}
+@keyframes grow{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+@keyframes pop{0%,15%{transform:scale(0)}35%,100%{transform:scale(1)}}
+@keyframes beat{0%,60%,100%{transform:translateY(0)}75%{transform:translateY(14px)}}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.35)}}
+@keyframes hop{0%,25%{transform:translateX(0)}40%,62%{transform:translateX(var(--hx))}78%,100%{transform:translateX(calc(var(--hx) * 2))}}
+@keyframes drop{0%{transform:translateY(-60px);opacity:0}20%{opacity:1}80%{transform:translateY(40px);opacity:1}100%{transform:translateY(50px);opacity:0}}
+@keyframes swell{0%,15%{transform:scale(.2)}65%,100%{transform:scale(1)}}
+@keyframes seq1{0%,6%{opacity:0}14%,100%{opacity:1}}
+@keyframes seq2{0%,36%{opacity:0}44%,100%{opacity:1}}
+@keyframes seq3{0%,66%{opacity:0}74%,100%{opacity:1}}
+.live .a-rock{animation:rock 3.2s ease-in-out infinite}
+.live .a-bob{animation:bob 2.6s ease-in-out infinite}
+.live .a-spin{animation:spin 16s linear infinite}
+.live .a-spinf{animation:spin 5s linear infinite}
+.live .a-pulse{animation:pulse 2.4s ease-in-out infinite}
+.live .a-blink{animation:blink 1.8s ease-in-out infinite}
+.live .a-flow{animation:flow 1.6s linear infinite}
+.live .a-fade{animation:fadeo 2.6s ease-in-out infinite}
+.live .a-breathe{animation:breathe 3s ease-in-out infinite}
+.live .a-scan{animation:scan 4.5s ease-in-out infinite}
+.live .a-cloud{animation:cloud 16s ease-in-out infinite}
+.live .a-puff{animation:puff 3s ease-out infinite}
+.live .a-float{animation:float 8s ease-in-out infinite}
+.live .a-heat{animation:heat 2.6s ease-in-out infinite}
+.live .a-glide{animation:glide 9s ease-in-out infinite}
+.live .a-vane{animation:vane 4s ease-in-out infinite}
+.live .a-swing{animation:swing 4.5s ease-in-out infinite}
+.live .a-sway{animation:sway 6s ease-in-out infinite}
+.live .a-glowf{animation:glowf 2.4s ease-in-out infinite}
+.live .a-grow{animation:grow 2.6s ease-in-out infinite;transform-origin:50% 100%}
+.live .a-pop{animation:pop 3.4s ease-out infinite}
+.live .a-beat{animation:beat 2.2s ease-in-out infinite}
+.live .a-flap{animation:flap .5s ease-in-out infinite}
+.live .a-hop{animation:hop 5s ease-in-out infinite}
+.live .a-drop{animation:drop 3.2s ease-in infinite}
+.live .a-swell{animation:swell 4s ease-in-out infinite alternate}
+.live .a-seq1{animation:seq1 5s linear infinite}
+.live .a-seq2{animation:seq2 5s linear infinite}
+.live .a-seq3{animation:seq3 5s linear infinite}
+.a-glowf{fill-opacity:.25}
