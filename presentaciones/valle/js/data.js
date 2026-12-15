@@ -93,7 +93,7 @@ window.TREE = [
       { id: 'a_datos', label: 'Datos', tags: ['pandas', 'construir la base de datos'] },
       { id: 'a_est', label: 'Estadística', tags: ['statsmodels · scikit-learn'] },
       { id: 'a_dl', label: 'Deep Learning', tags: ['PyTorch · PyTorch Geometric', 'Torch Spatiotemporal (GRIN) · PyPOTS'] },
-      { id: 'a_tda', label: 'TDA (opcional)', tags: ['giotto-tda', 'episodios extremos'] } ] } ] },
+      { id: 'a_tda', label: 'TDA', tags: ['giotto-tda', 'episodios extremos'] } ] } ] },
 ];
 
 /* Timetable: quién hace qué y qué entregamos el 12 de enero */
