@@ -21,7 +21,7 @@ Regla para todos: **no lean la pantalla.** En la pantalla solo están los nombre
 
 ### Organización — **Mateo**
 
-> Primero, cómo nos organizamos. Todas las tareas viven en GitHub, como issues, así cada quien sabe qué le toca y para cuándo. Los papers los guardamos en una biblioteca compartida de Zotero. Y tuvimos tres juntas semanales para ponernos de acuerdo.
+> Primero, cómo nos organizamos. Todas las tareas viven en GitHub, como issues, así cada quien sabe qué le toca y para cuándo. Los papers los guardamos en una biblioteca compartida de Zotero. Y tuvimos tres juntas, una por semana, para ponernos de acuerdo.
 >
 > Cada uno se fue a investigar un tema distinto. Les va a contar cada quien lo suyo.
 

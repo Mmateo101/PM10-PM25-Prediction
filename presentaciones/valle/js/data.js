@@ -6,7 +6,7 @@ window.TREE = [
     { id: 'org', label: 'Organización', kids: [
       { id: 'github', label: 'GitHub', tags: ['tareas e issues'] },
       { id: 'zotero', label: 'Zotero', tags: ['biblioteca de papers'] },
-      { id: 'juntas', label: '3 juntas semanales', tags: [] } ] },
+      { id: 'juntas', label: '3 juntas', tags: ['una por semana'] } ] },
     { id: 'miguel', label: 'Miguel · Modelos para la CDMX', kids: [
       { id: 'ramirez', label: 'Ramírez-Montañez (2021)', tags: ['PM10 y PM2.5', 'RAMA 2005–2019'] },
       { id: 'rnn3', label: 'Elman · LSTM · GRU', tags: ['redes recurrentes', 'la mejor fue GRU'] } ] },

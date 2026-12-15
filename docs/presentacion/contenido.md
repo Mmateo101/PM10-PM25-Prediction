@@ -16,7 +16,7 @@ Texto en pantalla mínimo: nombres de conceptos, no oraciones. Lo demás lo dice
 - **Fecha:** 15 de diciembre de 2026
 
 ## 2. ¿Qué hicimos en estas semanas?
-- **Organización:** GitHub (tareas e issues) · Zotero (papers) · 3 juntas semanales
+- **Organización:** GitHub (tareas e issues) · Zotero (papers) · 3 juntas (una por semana)
 - **Conceptos investigados (uno por persona):**
   - **Miguel — modelos para la CDMX:** paper Ramírez-Montañez (2021), PM10 y PM2.5 con datos de RAMA 2005–2019; redes recurrentes Elman, LSTM y GRU (la mejor fue GRU).
   - **Ian — entender los datos:** análisis estadístico previo para justificar técnicas; paper de PM10 en Monterrey (2010–2018); análisis topológico (TDA) para detectar episodios de alta contaminación (Malasia).

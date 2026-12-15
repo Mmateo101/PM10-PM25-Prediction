@@ -130,7 +130,7 @@ window.MUNDO = (() => {
       // cuarto de azotea: Zotero en la repisa y el calendario de juntas
       o += r(950, 440, 450, 330, '#EAD2B0') + r(940, 428, 470, 20, C.terracota2) + tinaco(1340, 428, 1.5) + tinaco(1280, 428, 1.2);
       o += tarjeta(985, 480, 190, 150, C.crema, 8) + [...Array(7)].map((_, i) => r(1000 + i * 24, 500, 18, 18, C.papel, 3) + r(1000 + i * 24, 526, 18, 18, C.papel, 3) + r(1000 + i * 24, 552, 18, 18, C.papel, 3)).join('') +
-        [[1000, 526], [1048, 526], [1096, 526]].map(([x, y], i) => g(c(x + 9, y + 9, 13, 'none', { stroke: C.terracota, 'stroke-width': 4 }), anim('a-pop fb', i * .5))).join('') + hand(1080, 604, 28, '3 juntas / semana');
+        [[1048, 500], [1048, 526], [1048, 552]].map(([x, y], i) => g(c(x + 9, y + 9, 10, 'none', { stroke: C.terracota, 'stroke-width': 3 }), anim('a-pop fb', i * .5))).join('') + hand(1080, 604, 26, '1 por semana · 3 juntas');
       o += r(1205, 560, 170, 12, C.madera2) + libros(1212, 560, 6, 5) + tarjeta(1300, 498, 64, 62, C.terracota, 8) + t(1332, 530, 44, 'Z', C.crema);
       o += hand(1290, 600, 28, 'Zotero');
       // la azotea (pretil)
