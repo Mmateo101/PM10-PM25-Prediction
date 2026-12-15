@@ -127,7 +127,7 @@ Regla para todos: **no lean la pantalla.** En la pantalla solo están los nombre
 >
 > En estadística: análisis multivariado, series de tiempo con ACF y PACF, y las pruebas para saber si los faltantes son MCAR, MAR o MNAR.
 >
-> Y herramientas: para deep learning, Keras, PyTorch, PyTorch Geometric, Torch Spatiotemporal y PyPOTS. Para estadística, statsmodels y scikit-learn. Y para el análisis topológico, librerías como giotto-tda y gudhi.
+> Y las herramientas: pandas para armar la base, statsmodels y scikit-learn para la estadística, y PyTorch con sus librerías para redes y grafos, que ya traen GRIN listo. El análisis topológico lo dejamos como opcional.
 
 ### Timetable: quién hace qué — **Mateo**
 

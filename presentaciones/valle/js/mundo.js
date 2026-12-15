@@ -233,7 +233,7 @@ window.MUNDO = (() => {
       o += jacaranda(150, 770, 2);
       o += puesto(520, 770, 400, C.talavera, libros(560, 640, 9, 3) + tarjeta(760, 586, 120, 54, C.crema, 6) + hand(820, 614, 26, 'LSTM'), 'Teoría ML / DL');
       o += puesto(960, 770, 400, C.jacaranda, libros(1000, 640, 7, 8) + tarjeta(1170, 580, 150, 60, C.crema, 6) + s('M1182,628 L1216,604 L1246,616 L1306,588', C.jacaranda, 4), 'Estadística');
-      o += puesto(1420, 770, 460, C.nopal, caja(1520, 640, 'PyTorch', 170) + caja(1700, 640, 'Keras', 150) + caja(1610, 580, 'gudhi', 140, C.adobe) + caja(1790, 580, 'statsmodels', 170, C.adobe, 20), 'Herramientas');
+      o += puesto(1420, 770, 460, C.nopal, caja(1520, 640, 'PyTorch', 170) + caja(1700, 640, 'pandas', 150) + caja(1610, 580, 'scikit-learn', 170, C.adobe, 20) + caja(1790, 580, 'statsmodels', 170, C.adobe, 20), 'Herramientas');
       o += persona(1380, 1000, 1, C.terracota) + persona(1900, 1010, .95, C.maiz);
       return o + particulas(26, 13, 0, 0, 1920, 700, [C.blanco, C.maiz2, C.rosa2], .45, [3, 8]); },
   };

@@ -90,9 +90,10 @@ window.TREE = [
       { id: 'a_acf', label: 'ACF · PACF', tags: ['series de tiempo'] },
       { id: 'a_pruebas', label: 'MCAR · MAR · MNAR', tags: ['pruebas de faltantes'] } ] },
     { id: 'herr', label: 'Herramientas', kids: [
-      { id: 'a_dl', label: 'Deep Learning', tags: ['Keras · PyTorch · PyTorch Geometric', 'Torch Spatiotemporal · PyPOTS'] },
+      { id: 'a_datos', label: 'Datos', tags: ['pandas', 'construir la base de datos'] },
       { id: 'a_est', label: 'Estadística', tags: ['statsmodels · scikit-learn'] },
-      { id: 'a_tda', label: 'TDA', tags: ['giotto-tda · persim · mogutda · ripser.py · gudhi'] } ] } ] },
+      { id: 'a_dl', label: 'Deep Learning', tags: ['PyTorch · PyTorch Geometric', 'Torch Spatiotemporal (GRIN) · PyPOTS'] },
+      { id: 'a_tda', label: 'TDA (opcional)', tags: ['giotto-tda', 'episodios extremos'] } ] } ] },
 ];
 
 /* Timetable: quién hace qué y qué entregamos el 12 de enero */
@@ -124,7 +125,7 @@ window.PLAN = {
       nb: [['<b>03_correlaciones</b>: entre contaminantes y con meteorología']],
       doc: [['Coordina el reporte del EDA', '9–11 ene']] },
     { n: 'Miguel', col: '#D9950F',
-      apr: [['Elman, LSTM, GRU en PyTorch o Keras']],
+      apr: [['Elman, LSTM, GRU en PyTorch']],
       bd: null,
       nb: [['<b>04_series_tiempo</b>: ACF, PACF, ciclos diario/semanal/anual']],
       doc: [['Sección de series de tiempo del reporte']] } ],

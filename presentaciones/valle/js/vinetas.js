@@ -216,9 +216,10 @@ window.VINETAS = (() => {
     a_acf: () => libro(C.jacaranda, lolli(100, 280, 9, [150, 120, 96, 76, 60, 48, 40, 32, 26], 22, C.jacaranda) + hand(190, 126, 30, 'ACF', C.jacaranda), lolli(330, 280, 9, [150, 70, 14, 10, 8, 6, 10, 8, 6], 22, C.jacaranda) + hand(420, 126, 30, 'PACF', C.jacaranda)),
     a_pruebas: () => libro(C.jacaranda, M.dado(140, 180, .8) + hand(140, 250, 30, 'MCAR') + M.nube(200, 160, .4, C.gris2) + lluvia(214, 260, 182, 3) + hand(240, 250, 30, 'MAR'),
       r(350, 140, 120, 64, C.crema, 10, { stroke: C.tinta, 'stroke-width': 4 }) + r(364, 156, 60, 32, C.gris2, 4) + c(446, 172, 10, C.terracota, anim('a-blink')) + hand(410, 250, 30, 'MNAR') + s('M120,290 l10,12 l20,-24 M220,290 l10,12 l20,-24 M390,290 l10,12 l20,-24', C.nopal, 5)),
-    a_dl: () => cajas(C.nopal, [[150, 330, 'PyTorch', 200, 30], [400, 330, 'Keras', 180, 30], [160, 270, 'PyTorch Geometric', 260, 22], [430, 270, 'PyPOTS', 160, 26], [300, 210, 'Torch Spatiotemporal', 300, 22]]),
+    a_datos: () => cajas(C.nopal, [[300, 330, 'pandas', 220, 30]], M.tarjeta(200, 110, 200, 150, C.crema, 8) + [0, 1, 2, 3].map(i => r(216, 126 + i * 32, 168, 22, i === 0 ? C.nopal2 : C.papel, 3)).join('') + [1, 2].map(k => s(`M${216 + k * 56},126 V246`, C.tinta2, 2)).join('')),
+    a_dl: () => cajas(C.nopal, [[170, 330, 'PyTorch', 220, 30], [430, 330, 'PyPOTS', 200, 28], [300, 270, 'PyTorch Geometric', 300, 24], [300, 210, 'Torch Spatiotemporal', 320, 22]]),
     a_est: () => cajas(C.nopal, [[170, 330, 'statsmodels', 260, 28], [430, 330, 'scikit-learn', 240, 28]], M.tarjeta(220, 120, 160, 110, C.crema, 8) + [0, 1, 2, 3].map(i => r(240 + i * 32, 210 - [40, 70, 54, 30][i], 22, [40, 70, 54, 30][i], C.jacaranda2, 3)).join('') + s('M236,200 L370,140', C.terracota, 4)),
-    a_tda: () => cajas(C.nopal, [[120, 330, 'giotto-tda', 200, 26], [330, 330, 'gudhi', 150, 28], [500, 330, 'persim', 150, 26], [200, 270, 'ripser.py', 180, 26], [400, 270, 'mogutda', 170, 26]],
+    a_tda: () => cajas(C.nopal, [[300, 330, 'giotto-tda', 240, 28]],
       tr(300, 160, 1, e(0, 6, 82, 44, C.madera2) + e(0, 0, 80, 42, C.adobe) + e(0, -4, 72, 34, C.rosa2) + e(0, -4, 22, 11, '#F3DDBF') + [[-40, -14, C.maiz], [30, -20, C.talavera], [44, 4, C.nopal], [-30, 10, C.crema], [8, 18, C.maiz]].map(([x, y, col]) => r(x, y, 10, 4, col, 2)).join('')) + hand(300, 96, 26, 'un hueco = topología', C.rosa)),
   };
   return id => V[id] ? M.svg('0 0 600 400', V[id]()) : null;

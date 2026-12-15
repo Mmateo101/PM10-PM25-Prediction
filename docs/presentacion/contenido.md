@@ -97,9 +97,10 @@ Remarcar: **no trabajamos del 20 de diciembre al 2 de enero**, así que son **do
   - Series de tiempo: ACF, PACF
   - Pruebas de faltantes: MCAR, MAR, MNAR
 - **Herramientas:**
-  - Deep Learning: Keras, PyTorch, PyTorch Geometric, Torch Spatiotemporal, PyPOTS
+  - Datos: pandas
   - Estadística: statsmodels, scikit-learn
-  - TDA: giotto-tda, persim, mogutda, ripser.py, gudhi
+  - Deep Learning: PyTorch, PyTorch Geometric, Torch Spatiotemporal (GRIN), PyPOTS
+  - TDA (opcional): giotto-tda
 
 ## 9. Timetable: quién hace qué y qué entregamos
 **Ventanas:** Semana 1 = 15–19 dic · Descanso = 20 dic–2 ene (sin trabajo) · Semana 2 = 4–11 ene · **Entrega = 12 ene: base de datos + análisis exploratorio.**
